@@ -1,0 +1,46 @@
+name: encriptador_rsa
+description: "Aplicación para encriptar y desencriptar archivos con RSA"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  file_picker: ^6.1.1      
+  encrypt: ^5.0.3          
+  path_provider: ^2.1.1    
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0    
+  msix: ^3.16.5            
+  flutter_launcher_icons: ^0.13.1 
+
+# Configuración del Icono de la App (el .exe)
+flutter_launcher_icons:
+  android: false
+  ios: false
+  windows:
+    generate: true
+    image_path: "assets/logo.png" # 
+    icon_size: 256
+
+flutter:
+  uses-material-design: true
+  assets: 
+    - assets/
+
+# Configuración del instalador para Windows
+msix_config:
+  display_name: "Encriptador RSA"
+  publisher_display_name: "Badiri"
+  identity_name: "com.badiri.encriptador"
+  publisher: "CN=Badiri"
+  version: 1.0.0.0
+  logo_path: "assets/logo.png"
+  capabilities: ""
